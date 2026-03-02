@@ -79,14 +79,21 @@
 # elif 5 > 4:
 #     print("5 is larger than 4!!!!!")
 
-x = "kimmo"
+# x = "kimmo"
 
 
-def my_capitalize(my_string):
-    x = my_string.upper()
-    print("In my function", x)
-    return x
+# def my_capitalize(my_string):
+#     x = my_string.upper()
+#     print("In my function", x)
+#     return x
 
 
-x = my_capitalize(x)  # x = my_string
-print(x)
+# x = my_capitalize(x)  # x = my_string
+# print(x)
+
+temperature = 15
+
+if temperature > 25:
+    print("Hot")
+elif temperature < 25:
+    print("Cold")
