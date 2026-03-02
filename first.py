@@ -91,9 +91,4 @@
 # x = my_capitalize(x)  # x = my_string
 # print(x)
 
-temperature = 15
 
-if temperature > 25:
-    print("Hot")
-elif temperature < 25:
-    print("Cold")
